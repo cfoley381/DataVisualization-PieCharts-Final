@@ -8,4 +8,4 @@ A3 Pie Chart Ordered is our original data from the experiment. data_tidier.py go
 
 <br> URL: [https://cfoley381.github.io/DataVisualization-PieCharts-Final/](https://cfoley381.github.io/DataVisualization-PieCharts-Final/)
 
-<br> Video Link: 
+<br> Video Link: https://vimeo.com/1254647776?fl=tl&fe=ec&share=copy
