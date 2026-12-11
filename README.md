@@ -2,7 +2,7 @@
 Continuation of A3 using our data about pie charts. We want to make an interactive visualization.
 
 <br> Overview:
-A3 Pie Chart Ordered is our original data from the experiment. data_tidier.py goes through the data and deletes the duplicate question from our survey and transforms the data if, the |original_value - actual value| > 40, then changes the value to 100 - original_value. This data is the tidied_data.csv. Aggregate.js calculates the values for each type of alignment. 
+A3 Pie Chart Ordered is our original data from the experiment. data_tidier.py goes through the data and deletes the duplicate question from our survey and transforms the data if, the |original_value - actual value| > 40, then changes the value to 100 - original_value. This data is the tidied_data.csv. Aggregate.js calculates the values for each type of alignment. Chart-drawer implements functions for drawing the charts based on the tided data. index.html then displays the charts with formatting showing for each chart it's actual value and what each user got based on the charts alignment.
 
 <br>Progress Book Link: [link text](https://wpi0-my.sharepoint.com/:w:/g/personal/kjgreenwood_wpi_edu/cQqEfDAdnnH1QLG_PisfeCyxEgUCl55prpdjM2DEkI7lPH7bLQ)
 
